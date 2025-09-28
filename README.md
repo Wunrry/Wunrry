@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Wenjun Wu (Wunrry)
 
-<!--
-**Wunrry/Wunrry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧑‍💻 About Me
+I currently hold dual roles as a **Data Scientist at Tencent Inc.** and a **Researcher at Galaxy AI Research**.  
+My work spans both **industry-scale data systems** and **cutting-edge AI research**.
 
-Here are some ideas to get you started:
+### 🔬 Research Interests
+- **Reinforcement Learning (RL):** theory and applications in complex decision-making  
+- **Embodied AI:** connecting algorithms with real-world physical interaction  
+- **Multi-Agent Systems:** design and development for **Physical AI** scenarios  
+- **Bridging theory & practice:** turning algorithmic advancements into deployable systems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Highlights
+- 📊 Building scalable **big data platforms** for R&D efficiency  
+- 🤖 Exploring **automation & control systems** in industrial robotics (e.g., TBM operations)  
+- 🌐 Passionate about **bridging research and engineering** through data-driven solutions  
+
+### 📫 Connect with Me
+- GitHub: [Wunrry](https://github.com/Wunrry)  
+- Email: [wunrry@gmail.com](mailto:wunrry@gmail.com)   
+
+---
+⭐️ *Always open to collaboration on AI, Agentic systems, and Robotics Research.*
