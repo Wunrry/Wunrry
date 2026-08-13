@@ -1,23 +1,25 @@
-# 👋 Hi, I'm Wenjun Wu (Wunrry)
+# 👋 Hi, I'm Wunrry (Wenjun Wu)
 
 ### 🧑‍💻 About Me
-I currently hold dual roles as a **Data Scientist at Tencent Inc.** and a **Researcher at Galaxy AI Research**.  
-My work spans both **industry-scale data systems** and **cutting-edge AI research**.
+I am currently a graduate student in the **Master's Program at Osaka Metropolitan University**, advised by [**Prof. Kai Cai**](https://www.caikai.org/).
+
+Previously, I worked as a **Data Scientist at Tencent**, building data systems for large-scale industrial applications.
+
+My research focuses on the intersection of **artificial intelligence and control**, with particular interests in AI-driven discrete control and robotics.
+
 
 ### 🔬 Research Interests
-- **Reinforcement Learning (RL):** theory and applications in complex decision-making  
-- **Embodied AI:** connecting algorithms with real-world physical interaction  
-- **Multi-Agent Systems:** design and development for **Physical AI** scenarios  
-- **Bridging theory & practice:** turning algorithmic advancements into deployable systems  
+- **AI-Driven Discrete Control:** learning-based methods for discrete-event and cyber-physical systems
+- **Robotics & Intelligent Control:** autonomous systems operating in real-world environments
+- **Reinforcement Learning:** scalable and reliable decision-making and control
 
 ### 🚀 Highlights
-- 📊 Building scalable **big data platforms** for R&D efficiency  
-- 🤖 Exploring **automation & control systems** in industrial robotics (e.g., TBM operations)  
-- 🌐 Passionate about **bridging research and engineering** through data-driven solutions  
+- 📊 Built scalable **big data platforms at Tencent** to improve R&D efficiency
+- 🤖 Explored **automation and control systems** for industrial robotics, including TBM operations
 
 ### 📫 Connect with Me
 - GitHub: [Wunrry](https://github.com/Wunrry)  
 - Email: [wunrry@gmail.com](mailto:wunrry@gmail.com)   
 
 ---
-⭐️ *Always open to collaboration on AI, Agentic systems, and Robotics Research.*
+⭐️ *Open to collaboration on AI, control systems, and robotics research.*
